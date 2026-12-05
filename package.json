@@ -7,18 +7,18 @@
     "url": "https://github.com/rjdellecese/effect-units/issues"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
-    "@changesets/config": "4.0.1",
-    "@effect/tsgo": "0.73.7",
-    "@effect/vitest": "4.1.7",
+    "@changesets/cli": "3.1.0",
+    "@changesets/config": "4.1.0",
+    "@effect/tsgo": "0.74.4",
+    "@effect/vitest": "4.2.0",
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
     "dpdm": "4.3.0",
-    "effect": "4.1.7",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "syncpack": "15.3.4",
-    "tsdown": "0.23.7",
+    "effect": "4.2.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "syncpack": "15.4.0",
+    "tsdown": "0.23.8",
     "vitest": "5.1.2"
   },
   "engines": {
