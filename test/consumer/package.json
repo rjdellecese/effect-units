@@ -2,8 +2,8 @@
   "name": "effect-units-consumer",
   "private": true,
   "devDependencies": {
-    "@effect/tsgo": "0.74.4",
-    "@types/node": "26.6.11"
+    "@effect/tsgo": "0.76.2",
+    "@types/node": "26.6.12"
   },
   "dependencies": {
     "effect": "4.0.0",
